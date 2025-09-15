@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-content form">
+        <h2>Adicionar nova postagem ao Blog</h2>
+        <form action="processa_postagem.php" method="POST">
+            <div class="input-box title">
+                <label for="title">Título da Postagem</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+            <div class="input-box content">
+                <label for="content">Conteúdo</label>
+                <textarea id="content" name="content" required></textarea>
+            </div>
+            <div class="input-box author">
+                <label for="author">Autor</label>
+                <input type="text" id="author" name="author" required>
+            </div>
+            <input class="btn-publish" type="submit" value="Publicar">
+        </form>
+    </div>
+</body>
+</html>
